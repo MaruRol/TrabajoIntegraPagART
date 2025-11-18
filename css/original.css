@@ -1,0 +1,521 @@
+
+*{
+      margin: 0;
+   padding: 0;  
+   box-sizing: border-box; 
+
+}*
+
+
+body{
+    background-color: #e698f0;
+    font-family:"Momo Signature", cursive;
+}
+
+p{
+    font-family: "Bitter", serif;
+    font-optical-sizing: auto;
+    font-weight: 200px;
+    font-size: large;
+    font-style: normal;
+
+}
+
+.msg{
+  text-align: center;
+  font-size:larger;
+}
+
+
+
+header{
+    width: 100%;
+    padding: 2px;
+    background-color: #782499;
+    color: #fff;
+    font-family:"Momo Signature", cursive;
+    
+
+}
+
+nav{
+    background-color: #ac3dce;
+    color: #fff;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul{
+    list-style: none;
+}
+
+nav ul li{
+    display: inline-block;
+    padding: 10px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #fff;
+    padding: 10px;
+}
+
+nav ul li:hover{
+  background-color: #e37ce3;
+  animation-duration: 0.5s;
+}
+
+
+footer{
+    width: 100%;
+    padding: 5px;
+    background-color: #782499;
+    text-align: center;
+}
+
+section{
+    width: 95%;
+    margin: 10px auto;
+    z-index: 50;
+}
+
+.icono{
+    position: relative;
+    top: 5px;
+}
+
+.img1{
+    width: 100%;
+    height: 300px;
+
+    background-image: url(../imag/pexels-fatihscapture-30726089.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+.img2{
+      width: 100%;
+    height: 300px;
+
+    background-image: url(../imag/cuantas-obras-realizo-emilio-pettoruti.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+.img3{
+      width: 100%;
+    height: 300px;
+
+    background-image: url(../imag/xulSolar.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+
+}
+
+.img4{
+    width: 100%;
+    height: 300px;
+
+    background-image: url(../imag/Cultura-1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+.img5{
+      width: 100%;
+    height: 300px;
+
+    background-image: url(../imag/marta-minujin-St-768x576.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+.img6{
+      width: 100%;
+    height: 300px;
+
+    background-image: url(../imag/Benito-Quinquela-Martín-047.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+
+}
+
+.medio{
+    width: 100%;
+    height: 150px;
+}
+
+/*--Galeria--*/
+:root{
+  --bg: #0f1724;
+  --card-bg: #0b1220;
+  --accent: #8ab4ff;
+  --text: #e6eef8;
+  --muted: #9fb0c7;
+  --radius: 12px;
+  --gap: 1rem;
+  --max-width: 1200px;
+  --shadow: 0 8px 24px rgba(2,6,23,0.6);
+  --transition: 220ms cubic-bezier(.2,.9,.3,1);
+  --caption-height: 2.4rem;}
+
+  .galeria{
+    display:grid;
+    gap:var(--gap);
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  }
+
+  .card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02));
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  cursor:pointer;
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  transition:transform var(--transition), box-shadow var(--transition);
+  outline: none;
+  }
+
+  .card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  display:block;
+  transition:transform var(--transition) ease;
+}
+
+
+/*Diseño del formulario*/
+form{
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fdb6fd;
+    border: 2px solid #ea2df4;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+form h2{
+    text-align: center;
+    color: #510358;
+    margin-bottom: 20px;
+}
+
+form label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #510358;
+}
+
+form input, form textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #9647ad;
+    border-radius: 6px;
+    font-size: 1em;
+}
+
+form input:focus, form textarea:focus{
+    outline: none;
+    border-color: #ea2df4;
+    box-shadow: 0 0 5px rgba(77, 134, 156, 0.5);
+}
+
+.enviar{
+    width: 100%;
+    padding: 12px;
+    background-color: #840ea8;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3 ease;
+}
+
+.enviar:hover{
+    background-color: #b355c2;
+}
+
+/* From Uiverse.io by cssbuttons-io */ 
+button {
+  --color: #560bad;
+  font-family: inherit;
+  display: inline-block;
+  width: 8em;
+  height: 2.6em;
+  line-height: 2.5em;
+  margin: 20px;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  border: 2px solid var(--color);
+  transition: color 0.5s;
+  z-index: 1;
+  font-size: 17px;
+  border-radius: 6px;
+  font-weight: 500;
+  color: var(--color);
+}
+
+button:before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  background: var(--color);
+  height: 150px;
+  width: 200px;
+  border-radius: 50%;
+}
+
+button:hover {
+  color: #fff;
+}
+
+button:before {
+  top: 100%;
+  left: 100%;
+  transition: all 0.7s;
+}
+
+button:hover:before {
+  top: -30px;
+  left: -30px;
+}
+
+button:active:before {
+  background: #710ca3;
+  transition: background 0s;
+}
+
+
+/* From Uiverse.io by vinodjangid07 */ 
+.card {
+  width: fit-content;
+  height: fit-content;
+  background-color: rgb(238, 238, 238);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 10px;
+  gap: 20px;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.055);
+  margin: 10px auto;
+}
+
+/*Para todos los contenedores de redes sociales*/
+/* From Uiverse.io by escannord */ 
+.wrapper {
+  display: inline-flex;
+  list-style: none;
+  height: 120px;
+  width: 100%;
+  padding-top: 40px;
+  font-family: "Poppins", sans-serif;
+  justify-content: center;
+}
+
+.wrapper .icon {
+  position: relative;
+  background: #fff;
+  z-index: 0;
+  border-radius: 50%;
+  margin: 10px;
+  width: 50px;
+  height: 50px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .icon::after {
+  content: "";
+  position: absolute;
+  display: inline-block;
+  height: 100%;
+  width: 100%;
+  background-color: transparent;
+  z-index: -1;
+  border-radius: 50%;
+  top: 100%;
+}
+.wrapper .icon:hover:after {
+  animation: bg-pos 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55) 1 both;
+  animation-timing-function: ease-in-out;
+}
+
+.wrapper .icon:hover {
+  color: #fff;
+  overflow: unset;
+  transition: color 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  animation: overflow-toggle 0.7s;
+}
+
+.wrapper .tooltip {
+  position: absolute;
+  top: 0;
+  font-size: 14px;
+  background: #fff;
+  color: #fff;
+  padding: 5px 8px;
+  border-radius: 5px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltip::before {
+  position: absolute;
+  content: "";
+  height: 8px;
+  width: 8px;
+  background: #fff;
+  bottom: -3px;
+  left: 50%;
+  transform: translate(-50%) rotate(45deg);
+  transition: all 0.3s 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .icon:hover .tooltip {
+  top: -45px;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.wrapper .icon:hover span,
+.wrapper .icon:hover .tooltip {
+  text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.1);
+}
+.wrapper .facebook::after {
+  background-color: #1877f2;
+}
+.wrapper .twitter::after {
+  background-color: #1da1f2;
+}
+.wrapper .instagram::after {
+  background-color: #e4405f;
+}
+
+.wrapper .facebook:hover .tooltip,
+.wrapper .facebook:hover .tooltip::before {
+  background: #1877f2;
+  color: #fff;
+}
+
+.wrapper .twitter:hover .tooltip,
+.wrapper .twitter:hover .tooltip::before {
+  background: #1da1f2;
+  color: #fff;
+}
+
+.wrapper .instagram:hover .tooltip,
+.wrapper .instagram:hover .tooltip::before {
+  background: #e4405f;
+  color: #fff;
+}
+
+@keyframes bg-pos {
+  0% {
+    top: 100%;
+  }
+  100% {
+    top: 0;
+  }
+}
+
+@keyframes overflow-toggle {
+  0% {
+    overflow: hidden;
+  }
+  100% {
+    overflow: visible;
+  }
+}
+
+
+/* --Menu Hamburguesa-- */
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #fff;
+  padding: 10px 15px;
+}
+
+/* ====== Media query para móviles ====== */
+@media (max-width: 480px) {
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #782499;
+    text-align: center;
+  }
+
+  nav ul li {
+    display: block;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  nav ul.show {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  header h1 {
+    font-size: 1.4em;
+    text-align: center;
+  }
+
+  header h2 {
+    font-size: 1em;
+    text-align: center;
+    padding: 0 10px;
+  }
+
+  .hero {
+    height: 250px;
+    background-size: cover;
+  }
+
+  section {
+    width: 90%;
+  }
+
+  p {
+    font-size: 0.95em;
+  }
+}
+
+
